@@ -10,6 +10,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>principles</module>
+        <module>pattern</module>
     </modules>
 
     <properties>
